@@ -73,4 +73,4 @@ I am passionate about building reliable systems, solving real-world problems, an
 
 📞 +2348117146866
 
-🔗 LinkedIn: (Add your LinkedIn link)
+🔗 LinkedIn: https://www.linkedin.com/in/nnoli-arinze-progress-534425320?utm_source=share_via&utm_content=profile&utm_medium=member_android
